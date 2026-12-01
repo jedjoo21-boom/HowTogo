@@ -122,23 +122,14 @@ a { color: var(--accent); }
   max-width: 30em;
 }
 
+/* Apple 공식 App Store 배지: 모양을 바꾸지 않고 높이만 맞춘다 (화면에서 40px 이상, 둘레에 여백) */
 .store-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 20px;
-  border-radius: 12px;
-  background: #000;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 16px;
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
 }
-
-.store-badge svg { width: 20px; height: 20px; fill: currentColor; }
-.store-badge[aria-disabled="true"] { cursor: default; opacity: 0.92; }
-a.store-badge[href]:hover { background: #1c1c1e; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.store-badge:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
 .hero-note { font-size: 14px; color: var(--hero-muted); margin: 12px 0 0; }
 
