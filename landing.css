@@ -138,6 +138,7 @@ a { color: var(--accent); }
 
 .store-badge svg { width: 20px; height: 20px; fill: currentColor; }
 .store-badge[aria-disabled="true"] { cursor: default; opacity: 0.92; }
+a.store-badge[href]:hover { background: #1c1c1e; }
 
 .hero-note { font-size: 14px; color: var(--hero-muted); margin: 12px 0 0; }
 
