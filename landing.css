@@ -262,3 +262,6 @@ footer a { color: var(--muted); }
   .topbar { gap: 14px; font-size: 14px; }
   .topbar .hide-narrow { display: none; }
 }
+
+/* 일본어 페이지: 한자가 한국어 글꼴 모양으로 나오지 않게 일본어 글꼴을 먼저 */
+:lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; word-break: normal; line-break: strict; }

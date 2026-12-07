@@ -91,3 +91,6 @@ hr { border: none; border-top: 1px solid var(--line); margin: 56px 0 8px; }
 footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
 
 nav .lang { margin-left: auto; }
+
+/* 일본어 페이지: 한자가 한국어 글꼴 모양으로 나오지 않게 일본어 글꼴을 먼저 */
+:lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; word-break: normal; line-break: strict; }
